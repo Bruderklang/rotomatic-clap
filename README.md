@@ -1,5 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" src="https://github.com/user-attachments/assets/dfd39336-1b1b-4079-8666-d23f0709fffd">
+    <img width="1300" alt="Rotomatic by Bruderklang" src="https://github.com/user-attachments/assets/5e7a801a-59e8-4b3c-a4f2-ba1ed0b11c1c">
+  </picture>
+  
 # Rotomatic for MPC Sample (running Melodee OS)
-
 This is Rotomatic as a CLAP plug-in for the **MPC Sample**, running under [Melodee](https://github.com/keremimo/melodee-sample). 
 It's the little sibling of the [Rotomatic VST3](https://bruderklang.com/things/rotomatic/).
 

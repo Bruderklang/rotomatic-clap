@@ -1,8 +1,9 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" src="https://github.com/user-attachments/assets/dfd39336-1b1b-4079-8666-d23f0709fffd">
-    <img width="1300" alt="Rotomatic by Bruderklang" src="https://github.com/user-attachments/assets/5e7a801a-59e8-4b3c-a4f2-ba1ed0b11c1c">
+    <source media="(prefers-color-scheme: dark)" srcset="images/logo-dark-theme.png">
+    <img width="1300" alt="Rotomatic by Bruderklang" src="images/logo-light-theme.png">
   </picture>
+</p>
   
 # Rotomatic for MPC Sample (running Melodee OS)
 This is Rotomatic as a CLAP plug-in for the **MPC Sample**, running under [Melodee](https://github.com/keremimo/melodee-sample). 
@@ -12,7 +13,7 @@ It's the little sibling of the **[Rotomatic VST3](https://bruderklang.com/things
 Marbles bounce around inside a spinning polygon, and every time one hits a wall it plays a note from the scale you picked. Turn up the gravity, add marbles, change the shape, and see what falls out.
 | Scale Mode | Custom Scale | Pool Mode |
 |---|---|---|
-|<img width="1280" height="960" alt="Scale Mode" src="https://github.com/user-attachments/assets/6361759a-8f6e-4f17-9c86-d58e82116179" />|<img width="1280" height="960" alt="Custom Scale" src="https://github.com/user-attachments/assets/799f4e7f-9aa4-41ce-873e-11199d4ad99d" />|<img width="1280" height="960" alt="Pool Mode" src="https://github.com/user-attachments/assets/0ff9ca79-a16e-492f-81ed-7cc55748800a" />|
+|<img width="1280" height="960" alt="Scale Mode" src="images/scale-mode.jpg" />|<img width="1280" height="960" alt="Custom Scale" src="images/custom-scale.jpg" />|<img width="1280" height="960" alt="Pool Mode" src="images/pool-mode.jpg" />|
 
 
 

@@ -6,7 +6,8 @@
   
 # Rotomatic for MPC Sample (running Melodee OS)
 This is Rotomatic as a CLAP plug-in for the **MPC Sample**, running under [Melodee](https://github.com/keremimo/melodee-sample). 
-It's the little sibling of the [Rotomatic VST3](https://bruderklang.com/things/rotomatic/).
+
+It's the little sibling of the **[Rotomatic VST3](https://bruderklang.com/things/rotomatic/)**.
 
 Marbles bounce around inside a spinning polygon, and every time one hits a wall it plays a note from the scale you picked. Turn up the gravity, add marbles, change the shape, and see what falls out.
 | Scale Mode | Custom Scale | Pool Mode |

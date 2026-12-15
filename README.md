@@ -6,7 +6,7 @@ It's the little sibling of the [Rotomatic VST3](https://bruderklang.com/things/r
 Marbles bounce around inside a spinning polygon, and every time one hits a wall it plays a note from the scale you picked. Turn up the gravity, add marbles, change the shape, and see what falls out.
 | Scale Mode | Custom Scale | Pool Mode |
 |---|---|---|
-|<img width="1280" height="960" alt="WIN_20261215_21_32_27_Pro" src="https://github.com/user-attachments/assets/6361759a-8f6e-4f17-9c86-d58e82116179" />|<img width="1280" height="960" alt="WIN_20261215_21_35_07_Pro" src="https://github.com/user-attachments/assets/799f4e7f-9aa4-41ce-873e-11199d4ad99d" />|<img width="1280" height="960" alt="WIN_20261215_21_34_21_Pro" src="https://github.com/user-attachments/assets/0ff9ca79-a16e-492f-81ed-7cc55748800a" />|
+|<img width="1280" height="960" alt="Scale Mode" src="https://github.com/user-attachments/assets/6361759a-8f6e-4f17-9c86-d58e82116179" />|<img width="1280" height="960" alt="Custom Scale" src="https://github.com/user-attachments/assets/799f4e7f-9aa4-41ce-873e-11199d4ad99d" />|<img width="1280" height="960" alt="Pool Mode" src="https://github.com/user-attachments/assets/0ff9ca79-a16e-492f-81ed-7cc55748800a" />|
 
 
 
@@ -32,6 +32,7 @@ Marbles bounce around inside a spinning polygon, and every time one hits a wall 
 
 ### Modes
 **Custom**: pads 1–12 turn C to B on or off, pad 13 resets to the root key.
+
 **Pool**: each pad drops a marble that always plays that pad's note (up to 12). See Other controls below.
 
 ### Knobs
@@ -60,3 +61,11 @@ Marbles bounce around inside a spinning polygon, and every time one hits a wall 
 
 ### Good to know
 - SEQ RECORD records your pad presses, not Rotomatic's notes: Melodee records the notes before the MIDI FX chain. Freeze the track to keep what Rotomatic played.
+
+## Credits and license
+
+Rotomatic is made by [Bruderklang](https://bruderklang.com). It runs on [Melodee](https://github.com/keremimo/melodee-sample) by Kerem Kiliç (Ellic Studio).
+
+Free to use, including in commercial music. Please don't sell it or bundle it with anything paid. See [LICENSE.txt](LICENSE.txt). Third-party components are listed in [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt).
+
+Rotomatic is not affiliated with or endorsed by inMusic or Akai Professional. MPC and MPC Sample are trademarks of inMusic Brands.

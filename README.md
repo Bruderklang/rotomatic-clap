@@ -16,13 +16,15 @@ Marbles bounce around inside a spinning polygon, and every time one hits a wall 
 - A keygroup (.xpm program), plug-in or MIDI track to put Rotomatic on
 
 ### Quick start
-1. Put Rotomatic in the track's MIDI FX chain: **Stage → B2 → MIDI FX**.
-2. Push the encoder to go full screen.
-3. Press **+ / −** to add or remove marbles.
-4. Turn the encoder to spin the polygon by hand.
-5. Hold **SHIFT** for more parameters.
-6. While holding SHIFT, turn the encoder for the second set.
-7. **Set Timing to a division to lock the notes to the beat.**
+1. Download `RotomaticMidiFx.clap` from the [latest release](../../releases/latest).
+2. Copy it to `Melodee/Plugins/` on the SD card.
+3. Put Rotomatic in the track's MIDI FX chain: **Stage → B2 → MIDI FX**.
+4. Push the encoder to go full screen.
+5. Press **+ / −** to add or remove marbles.
+6. Turn the encoder to spin the polygon by hand.
+7. Hold **SHIFT** for more parameters.
+8. While holding SHIFT, turn the encoder for the second set.
+9. **Set Timing to a division to lock the notes to the beat.**
 
 ### Important
 - Pads need the chromatic layout, starting from C2 (pad 1 = C2), to work as intended.

@@ -51,7 +51,7 @@ Marbles bounce around inside a spinning polygon, and every time one hits a wall 
 | SHIFT + K1 (set 1) | **Scale** | One of 10 scales, or the Custom or Pool mode |
 | SHIFT + K2 (set 1) | **Key** | The scale's root key |
 | SHIFT + K3 (set 1) | **Length** | Note length (0.1–2 s) |
-| SHIFT + K1 (set 2) | **Timing** | Off: notes play on collision. 1:1 / 1:2 / 1:4 / 1:8: notes wait for the next division of the beat. |
+| SHIFT + K1 (set 2) | **Timing** | Off: notes play on collision. 1:1 / 1:2 / 1:3 / 1:4 / 1:5 / 1:6 / 1:7 / 1:8 - notes wait for the next division of the beat. |
 | SHIFT + K2 (set 2) | **Collision** | Marbles also bounce off each other, playing more notes |
 | SHIFT + K3 (set 2) | **Velocity** | Impact (harder hit = louder) or a fixed velocity from 1 to 127 |
 
